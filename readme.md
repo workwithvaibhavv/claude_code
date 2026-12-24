@@ -1,3 +1,5 @@
+https://github.com/workwithvaibhavv/claude_code/releases/download/v0.1.0/Code.Demo.mov
+
 # Claude Code - Design
 
 Modular architecture and design for an agentic coding assistant.
