@@ -4,6 +4,12 @@ https://github.com/workwithvaibhavv/claude_code/releases/download/v0.1.0/Code.De
 
 Modular architecture and design for an agentic coding assistant.
 
+## Demo
+
+[![Watch Demo Video](https://img.shields.io/badge/Demo-Watch%20Video%20(v0.1.0)-%23d97757?style=for-the-badge)](https://github.com/workwithvaibhavv/claude_code/releases/download/v0.1.0/Code.Demo.mov)
+
+[Download / Watch `Code.Demo.mov`](https://github.com/workwithvaibhavv/claude_code/releases/download/v0.1.0/Code.Demo.mov)
+
 ## Project Structure
 
 ```text
